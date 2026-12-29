@@ -1,0 +1,7 @@
+{
+  "name": "repomap",
+  "private": true,
+  "license": "MIT",
+  "scripts": {"build": "node build.mjs"},
+  "dependencies": {"typescript": "5.8.3"}
+}
